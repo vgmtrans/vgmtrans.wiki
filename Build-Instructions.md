@@ -11,10 +11,6 @@ Requirements
 - [Windows SDK v7.x](http://www.microsoft.com/en-us/download/details.aspx?id=8279) or later
   - Visual Studio 2010 includes Windows SDK v7.0a.
   - You may encounter trouble: [Windows SDK Fails to Install with Return Code 5100](http://support.microsoft.com/kb/2717426)
-- [DirectX SDK (August 2007)](http://www.microsoft.com/en-us/download/details.aspx?id=13287)
-  - **DO NOT USE THE LATEST VERSION.** This is the final version that supports DirectMusic.
-  - You may encounter trouble: ["S1023" error when you install the DirectX SDK (June 2010)](http://support.microsoft.com/kb/2728613)
-- [Windows Template Library (WTL) 8.1](http://sourceforge.net/projects/wtl/)
 - [Boost C++ Libraries](http://www.boost.org/users/download/)
   - Only header-only libraries are required.
   - However, if you want to install the complete set of boost libraries, you can obtain [prebuilt windows binaries of boost](https://sourceforge.net/projects/boost/files/boost-binaries/).
@@ -26,6 +22,10 @@ Please read "Visual Studio Express and ATL headers" section below, if you are go
 
 The following dependencies are included in VGMTrans source code package. You do not need to install them. Developers might want to upgrade them though.
 
+- [DirectX SDK (August 2007)](http://www.microsoft.com/en-us/download/details.aspx?id=13287)
+  - **DO NOT USE THE LATEST VERSION.** This is the final version that supports DirectMusic.
+  - You may encounter trouble: ["S1023" error when you install the DirectX SDK (June 2010)](http://support.microsoft.com/kb/2728613)
+- [Windows Template Library (WTL) 9.0](http://sourceforge.net/projects/wtl/)
 - [zlib](http://www.zlib.net/)
 - [TinyXML](http://www.grinninglizard.com/tinyxml/)
 - [yaml-cpp](https://code.google.com/p/yaml-cpp/)
