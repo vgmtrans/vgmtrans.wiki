@@ -18,7 +18,7 @@ Requirements
 - [Boost C++ Libraries](http://www.boost.org/users/download/)
   - Only header-only libraries are required.
   - However, if you want to install the complete set of boost libraries, you can obtain [prebuilt windows binaries of boost](https://sourceforge.net/projects/boost/files/boost-binaries/).
-  - Also, I suggest you define BOOST_ROOT environment variable. CMake cannot find boost libraries without it.
+  - Also, I suggest you define BOOST_ROOT environment variable. [CMake](http://www.cmake.org/) cannot find boost libraries without it.
 
 Please read "Visual Studio Express and ATL headers" section below, if you are going to use Visual Studio Express.
 
