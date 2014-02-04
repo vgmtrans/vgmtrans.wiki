@@ -54,7 +54,7 @@ Here is a step-by-step guide for Visual Studio Express 2012 and WTL 8.1:
    stdafx.h(33) : error C2065: '_stdcallthunk' : undeclared identifier.
    ```
    Open the stdafx.h and comment out the following line.
-   ```c
+   ```
    #define _WTL_SUPPORT_SDK_ATL3
    ```
 5. You will still see a linker error.
