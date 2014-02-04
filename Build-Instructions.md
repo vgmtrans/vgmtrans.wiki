@@ -1,6 +1,3 @@
-Build Instructions
-==================
-
 This article guides how to build VGMTrans from source code.
 
 If you find an error in the document, please tell us, or edit the page.
