@@ -1,1 +1,1 @@
-Welcome to the vgmtrans wiki!
+What resources are you looking for? Find a page from a "Pages" tab above.
