@@ -5,9 +5,8 @@ If you find an error in the document, please tell us, or edit the page.
 Requirements
 ------------
 
-- [Visual Studio](http://www.visualstudio.com/) 2010 SP1
+- [Visual Studio Community](http://www.visualstudio.com/products/visual-studio-community-vs) 2013
   - Later versions also might work.
-  - Express edition is allowed, but NOT recommended, because of ATL headers.
 - [Windows SDK v7.x](http://www.microsoft.com/en-us/download/details.aspx?id=8279) or later
   - Visual Studio 2010 includes Windows SDK v7.0a.
   - You may encounter trouble: [Windows SDK Fails to Install with Return Code 5100](http://support.microsoft.com/kb/2717426)
@@ -37,6 +36,8 @@ Also, VGMTrans uses the following components.
 
 Visual Studio Express and ATL headers
 -------------------------------------
+
+**Use [Visual Studio Community](http://www.visualstudio.com/products/visual-studio-community-vs) instead of Visual Studio Express.**
 
 VGMTrans cannot be compiled without ATL headers, because of WTL. Since ATL headers are not included in Visual Studio Express, you need to install them by hand. Try searching "Visual Studio 20XX atlbase.h", and you will find many guides written by pioneers.
 
