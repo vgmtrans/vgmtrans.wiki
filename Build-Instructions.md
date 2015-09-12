@@ -5,11 +5,19 @@ If you find an error in the document, please tell us, or edit the page.
 Requirements
 ------------
 
-- [Visual Studio Community](http://www.visualstudio.com/products/visual-studio-community-vs) 2013
+VGMTrans has two versions at the moment.
+
+### New Qt Version
+
+Work in progress.
+
+### Old WTL Version
+
+- [Visual Studio Community](http://www.visualstudio.com/products/visual-studio-community-vs) 2015
   - Later versions also might work.
-- [Windows SDK v7.x](http://www.microsoft.com/en-us/download/details.aspx?id=8279) or later
-  - Visual Studio 2010 includes Windows SDK v7.0a.
-  - You may encounter trouble: [Windows SDK Fails to Install with Return Code 5100](http://support.microsoft.com/kb/2717426)
+  - Visual Studio 2013 will also work, but you need to use the right version of Windows SDK and recompile TinyXML library.
+- [Windows SDK v8.x](https://msdn.microsoft.com/windows/desktop/bg162891.aspx) or later
+  - Visual Studio 2013 includes Windows SDK v8.1a.
 - [Boost C++ Libraries](http://www.boost.org/users/download/)
   - Only header-only libraries are required.
   - However, if you want to install the complete set of boost libraries, you can obtain [prebuilt windows binaries of boost](https://sourceforge.net/projects/boost/files/boost-binaries/).
