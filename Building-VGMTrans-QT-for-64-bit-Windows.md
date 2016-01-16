@@ -6,10 +6,10 @@ This guide explains how to build the QT version of VGMTrans on 64-bit Windows us
 MSYS2, much like Cygwin, is essentially a unix environment within Windows. A minimal familiarity with unix shells will go a long way when using it.
 
 # Install MSYS2
-[Download](https://msys2.github.io/) and install MSYS2 for x86_64. Follow the setup instructions on the site.
+[Download](https://msys2.github.io/) and install MSYS2 for **x86_64**. Follow the setup instructions on the site.
 
 # Install Build Tools
-Install dependencies using the pacman dependency manager that comes with MSYS2:
+Install build tool dependencies using the pacman dependency manager that comes with MSYS2:
 
 `pacman -S git automake autoconf libtool m4 make pkg-config patch python2 cmake mingw-w64-x86_64-cmake`
 
@@ -62,12 +62,17 @@ Or build the libraries ourself (the path of pain):
 `make`  
 
 # Build VGMTrans
+
 Change the directory back to the vgmtrans root directory:  
+
 `cd ../..`  
+
 Next, we'll make a directory to store our build files and move to it:  
+
 `mkdir build`  
-`cd build`  
-Run CMake to generate a Makefile:  
+`cd build`
+
+Run CMake to generate a Makefile and build:  
+
 `cmake .. -G "MSYS Makefiles"`  
-Build this bad boy:  
 `make`
