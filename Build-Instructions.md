@@ -9,7 +9,9 @@ VGMTrans has two versions at the moment.
 
 ### New Qt Version
 
-Work in progress.
+Note that the QT version of VGMTrans is still very much a WIP.
+[Build Instructions for Windows](Building-the-WIP-QT-version-of-VGMTrans-for-64-bit-Windows)
+[Build Instructions for Mac OS X](Building-the-WIP-QT-version-of-VGMTrans-for-OS-X)
 
 ### Old WTL Version
 
