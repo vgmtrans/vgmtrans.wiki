@@ -21,10 +21,6 @@ Note that the QT version of VGMTrans is still very much a WIP.
   - Visual Studio 2013 will also work, but you need to use the right version of Windows SDK and recompile TinyXML library.
 - [Windows SDK v8.x](https://msdn.microsoft.com/windows/desktop/bg162891.aspx) or later
   - Visual Studio 2013 includes Windows SDK v8.1a.
-- [Boost C++ Libraries](http://www.boost.org/users/download/)
-  - Only header-only libraries are required.
-  - However, if you want to install the complete set of boost libraries, you can obtain [prebuilt windows binaries of boost](https://sourceforge.net/projects/boost/files/boost-binaries/).
-  - Also, I suggest you define BOOST_ROOT environment variable. [CMake](http://www.cmake.org/) cannot find boost libraries without it.
 
 Please read "Visual Studio Express and ATL headers" section below, if you are going to use Visual Studio Express.
 
@@ -38,7 +34,6 @@ The following dependencies are included in VGMTrans source code package. You do 
 - [Windows Template Library (WTL) 9.0](http://sourceforge.net/projects/wtl/)
 - [zlib](http://www.zlib.net/)
 - [TinyXML](http://www.grinninglizard.com/tinyxml/)
-- [yaml-cpp](https://code.google.com/p/yaml-cpp/)
 
 Also, VGMTrans uses the following components.
 
