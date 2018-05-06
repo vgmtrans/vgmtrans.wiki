@@ -1,1 +1,1 @@
-What resources are you looking for? Find a page from a "Pages" tab above.
+What resources are you looking for? Find a page from a "Pages" tab next to this.
