@@ -2,6 +2,10 @@
 The Qt port of vgmtrans is a work-in-progress and those instructions are not guaranteed to be working universally.
 Please also note that the Qt version is not feature-complete and not intended for normal usage yet.
 
+At the moment, Qt5 must be installed manually on all platforms. Other libraries (zlib, minizip, tinyxml) will be built and linked statically if missing from the system.
+
+To generate redistributable Windows binaries, you might need the [Qt Deploy Tool](https://doc.qt.io/qt-5/windows-deployment.html). Respect the license if you choose to redistribute your builds!
+
 ## On Linux
 A reasonably modern Linux installation should have no troubles with the required dependencies.
 ### Requirements
@@ -57,7 +61,7 @@ Setting up the environment will take a while; bulding with this method is recomm
 _* Note: this is for building a x64 binary; use the 32-bit alternatives if you wish to build a 32-bit binary_
 
 ## On Mac OS X (untested)
-Building with this method should work but it has not been officially tested
+Building with this method should work, but it has not been officially tested.
 ### Requirements
 * [Xcode](https://itunes.apple.com/hr/app/xcode/id497799835)
 * [Brew](https://brew.sh/)
