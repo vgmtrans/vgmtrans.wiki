@@ -1,21 +1,4 @@
-This article guides how to build VGMTrans from source code.
-
-If you find an error in the document, please tell us, or edit the page.
-
-Requirements
-------------
-
-VGMTrans has two versions at the moment.
-
-### New Qt Version
-
-Note that the QT version of VGMTrans is still very much a WIP.
-
-[Build Instructions for Windows](Building-the-WIP-QT-version-of-VGMTrans-for-64-bit-Windows)  
-[Build Instructions for Mac OS X](Building-the-WIP-QT-version-of-VGMTrans-for-OS-X)
-
-### Old WTL Version
-
+### Requirements
 - [Visual Studio Community](http://www.visualstudio.com/products/visual-studio-community-vs) 2015
   - Later versions also might work.
   - Visual Studio 2013 will also work, but you need to use the right version of Windows SDK and recompile TinyXML library.
@@ -24,7 +7,7 @@ Note that the QT version of VGMTrans is still very much a WIP.
 
 Please read "Visual Studio Express and ATL headers" section below, if you are going to use Visual Studio Express.
 
-### Other Dependencies ###
+### Other Dependencies
 
 The following dependencies are included in VGMTrans source code package. You do not need to install them. Developers might want to upgrade them though.
 
