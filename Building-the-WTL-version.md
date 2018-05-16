@@ -1,3 +1,4 @@
+# Compiling the WTL version
 ### Requirements
 - [Visual Studio Community](http://www.visualstudio.com/products/visual-studio-community-vs) 2015
   - Later versions also might work.
