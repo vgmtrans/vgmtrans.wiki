@@ -56,7 +56,7 @@ Setting up the environment will take a while; bulding with this method is recomm
 6. Go back to the instance of Visual Studio you opened in step 3, and go to `File -> Open -> CMake`
 7. Navigate to the folder you cloned vgmtrans into and select _CMakeList.txt_
 8. If everything was done correctly, Visual Studio will open the project and take some little time to build a CMake cache.
-9. Click on the green play button (if it says to select a startup item, click on it and then click on vgmtrans.exe first). The build will start.
+9. Click on the green play button (if it says to select a startup item, click on the dropdown arrow next to the green play button, and then click on "vgmtrans.exe" first). The build will then start.
 
 _* Note: this is for building a x64 binary; use the 32-bit alternatives if you wish to build a 32-bit binary_
 
