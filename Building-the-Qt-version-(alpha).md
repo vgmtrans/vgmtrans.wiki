@@ -1,4 +1,3 @@
-# Compiling the Qt version
 The Qt port of vgmtrans is a work-in-progress and those instructions are not guaranteed to be working universally.
 Please also note that the Qt version is not feature-complete and not intended for normal usage yet.
 
