@@ -2,14 +2,20 @@
 The Qt port of vgmtrans is a work-in-progress and those instructions are not guaranteed to be working universally.
 Please also note that the Qt version is not feature-complete and not intended for normal usage yet.
 
-At the moment, Qt5 must be installed manually on all platforms. Other libraries (zlib, minizip, tinyxml) will be built and linked statically if missing from the system.
+At the moment, Qt5 must be installed manually on all platforms. The system will try to build statically any other library that doesn't come with the system.
 
-To generate redistributable Windows binaries, you might need the [Qt Deploy Tool](https://doc.qt.io/qt-5/windows-deployment.html). Respect the license if you choose to redistribute your builds!
+To generate redistributable Windows binaries, you will need the [Qt Deploy Tool](https://doc.qt.io/qt-5/windows-deployment.html). Respect the license if you choose to redistribute your builds!
 
-## On Linux
+|Contents|
+|-|
+|[Building on Linux](#linux)|
+|[Building on Windows (MSYS2)](#msys2)|
+|[Building on Windows (Visual Studio)](#vs)|
+|[Building on OS X](#osx)|
+## On Linux <a name="linux">
 A reasonably modern Linux installation should have no troubles with the required dependencies.
 ### Requirements
-* A C++17-compatible compiler
+* A C++14-compatible compiler
 * Qt5
 ### Setting up the environment
 Use your distribution package manager to install Qt5 and a C++17-compatible compiler.
@@ -21,8 +27,9 @@ Be sure to install the _development files_ for Qt5 and not just the runtime comp
 4. Run `cmake ..`
 5. Run `make -j$(nproc)`
 
-## On Windows, using MSYS2
-The most straightforward method to build on Windows. **Recommended.**
+## On Windows, using MSYS2 <a name="msys2">
+The quickest method for building VGMTrans, not recommended for debugging.
+The generated binaries are also not very portable (you will need to include the needed runtime dlls)
 ### Requirements
 * [MSYS2](http://www.msys2.org/)
 ### Setting up the environment
@@ -38,10 +45,10 @@ _Note: `x86_64` in package names will install packages for building a x64 binary
 4. Run `cmake -G "MSYS Makefiles" ..`
 5. Run `make -j$(nproc)`
 
-## On Windows, using VS2017 open-folder
-Setting up the environment will take a while; bulding with this method is recommended only if you need the debug tools offered by Visual Studio.
+## On Windows, using VS2017 <a name="vs">
+Setting up the environment will take a while; bulding with this method is recommended only if you need the debug tools offered by Visual Studio or want to distribute the application.
 ### Requirements
-* Visual Studio 2017 (IDE)
+* Microsoft Build tools or Visual Studio 2017. We will illustrate how to build from the IDE; using the build tools is similar to the MSYS2 method, but you need to do everything from the developer tools command line.
 * [Qt5 (open source)](https://www.qt.io/download)
 * [Git](https://git-scm.com/download/win)
 ### Setting up the environment
@@ -60,17 +67,18 @@ Setting up the environment will take a while; bulding with this method is recomm
 
 _* Note: this is for building a x64 binary; use the 32-bit alternatives if you wish to build a 32-bit binary_
 
-## On Mac OS X (untested)
-Building with this method should work, but it has not been officially tested.
+## On Mac OS X <a name="osx">
 ### Requirements
-* [Xcode](https://itunes.apple.com/hr/app/xcode/id497799835)
+* Developer tools or [Xcode](https://itunes.apple.com/hr/app/xcode/id497799835)
 * [Brew](https://brew.sh/)
 ### Setting up the environment
-1. Install Xcode from the App Store
-2. Run `brew install git qt cmake`
+1. Either run 'gcc' from the command line and install the developer tools, or download Xcode from the App Store.
+2. Run `brew install git qt cmake minizip`
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans`
 2. Navigate into the vgmtrans folder, then run `git checkout qt-port`
 3. Run `mkdir build && cd build`
 4. Run `cmake ..`
 5. Run `make`
+
+You will obtain a portable vgmtrans.app
