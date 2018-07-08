@@ -21,9 +21,12 @@ A reasonably modern Linux installation should have no troubles with the required
 ### Requirements
 * A C++14-compatible compiler
 * Qt5
+* fluidsynth (latest stable recommended)
 ### Setting up the environment
-Use your distribution package manager to install Qt5 and a C++17-compatible compiler.
+Use your distribution package manager to install Qt5 and fluidsynth.
 Be sure to install the _development files_ for Qt5 and not just the runtime components.
+You should already have a C++-14 compiler. In case you don't, please install GCC >= 5 or Clang >= 3.4.
+
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans`
 2. Navigate into the vgmtrans folder, then run `git checkout qt-port`
@@ -39,7 +42,7 @@ The quickest method for building VGMTrans. By default, this will link to static 
 ### Setting up the environment
 1. Download and install MSYS2 (follow the guide on the website)
 2. Open a MSYS2 shell and run this command to install the following packages:
-`pacman -S make git mingw-w64-x86_64-cmake mingw-w64-x86_64-gcc mingw-w64-x86_64-qt5-static`
+`pacman -S make git mingw-w64-x86_64-cmake mingw-w64-x86_64-gcc mingw-w64-x86_64-qt5-static mingw-w64-fluidsynth`
 
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans`
@@ -61,14 +64,15 @@ Static building is currently unavailable (missing static Qt5 dependencies)
 1. Download and install the Build Tools for Visual Studio 2017
 2. Download and install Git for Windows
 3. [Download and install vcpkg](https://github.com/Microsoft/vcpkg#quick-start)
-4. Once vcpkg is installed, run `vcpkg install zlib minizip qt5-base --triplet x64-windows` 
+4. Once vcpkg is installed, run `vcpkg install zlib minizip qt5-base fluidsynth --triplet x64-windows` 
 5. Download and install CMake (be sure add it to your PATH - the installer will ask if you want to do it)
 ### Building
 1. Launch the Visual Studio developer command-line (e.g. *x64 Native Tools Command Prompt for VS 2017*) from any directory you like, and run `git clone https://github.com/vgmtrans/vgmtrans`
 2. Navigate into 'vgmtrans' and run `git checkout qt-port`
 3. Run `mkdir build && cd build`
 4. Run `cmake -G "NMake Makefiles" .. `
-4.5. Optional step: run `set CL=/MP` to build with all the CPU cores (faster, will make the system less responsive)
+
+    4.1. Optional step: run `set CL=/MP` to build with all the CPU cores (faster, will make the system less responsive)
 5. Run `nmake`
 ### Troubleshooting
 - CMake can't find Qt5  
@@ -83,9 +87,10 @@ Setting up the environment will take a while; bulding with this method is recomm
 ### Setting up the environment
 1. Download and install Visual Studio 2017
 2. Download and install Qt5
+3. Download and install fluidsynth
 ### Building
 1. Launch `Qt 5.x.x 64-bit for Desktop (MSVC 2017)`*
-2. From the same command line, launch `vcvars.64` (usually found in `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvars64.bat`)*
+2. From the same command line, launch `vcvars64` (usually found in `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvars64.bat`)*
 3. From the same command line, launch `devenv.exe` (usually found in `"C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\devenv.exe"`)
 4. Launch a Git shell from a directory you like, and run `git clone https://github.com/vgmtrans/vgmtrans`
 5. Run `git checkout qt-port`
@@ -100,7 +105,7 @@ Setting up the environment will take a while; bulding with this method is recomm
 * [Brew](https://brew.sh/)
 ### Setting up the environment
 1. Either run 'gcc' from the command line and install the developer tools, or download Xcode from the App Store.
-2. Run `brew install git qt cmake minizip`
+2. Run `brew install git qt cmake minizip fluid-synth`
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans`
 2. Navigate into the vgmtrans folder, then run `git checkout qt-port`
