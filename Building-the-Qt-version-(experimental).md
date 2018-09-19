@@ -1,8 +1,6 @@
 ## **Notice**
-The Qt port of VGMTrans is a work-in-progress and those instructions are not guaranteed to be working universally.
-Please also note that the Qt version is not feature-complete and **not intended for normal usage yet**.
-
-At the moment, Qt5 must be installed manually on all platforms. Although the following instructions will guide you through a complete environment, the build system will try to build statically any other library that could not find installed.
+The Qt port of VGMTrans is a work-in-progress and those instructions are subject to change.
+While not being feature-complete, the port is in a stage that makes it suitable for normal usage.
 
 ### A note on 32-bit binaries
 While there should be no problems compiling VGMTrans-Qt for 32-bit platforms, the following build instructions don't cover that in detail, as it is not a common setup. 
@@ -16,12 +14,16 @@ While there should be no problems compiling VGMTrans-Qt for 32-bit platforms, th
 |[Building on OS X](#osx)|
 
 
+***
+
+
 ## On Linux <a name="linux">
 A reasonably modern Linux installation should have no troubles with the required dependencies.
 ### Requirements
 * A C++14-compatible compiler
+* CMake
 * Qt5
-* fluidsynth (latest stable recommended)
+* fluidsynth 2.0
 ### Setting up the environment
 Use your distribution package manager to install Qt5 and fluidsynth.
 Be sure to install the _development files_ for Qt5 and not just the runtime components.
@@ -33,6 +35,8 @@ You should already have a C++-14 compiler. In case you don't, please install GCC
 3. Run `mkdir build && cd build`
 4. Run `cmake ..`
 5. Run `make -j$(nproc)`
+
+***
 
 ## On Windows, using MSYS2 <a name="msys2">
 The quickest method for building VGMTrans. By default, this will link to static libraries: it would be otherwise impossible to run the built binary outside of the MSYS2 environment (unless you ship its runtime dynamic libraries, but that is not recommended).
@@ -50,7 +54,6 @@ The quickest method for building VGMTrans. By default, this will link to static 
 3. Run `mkdir build && cd build`
 4. Run `cmake -G "MSYS Makefiles" ..`
 5. Run `make -j$(nproc)`
-
 
 ## On Windows, using VS2017 and vcpkg <a name="vs-noide">
 This method involves use of the command line and doesn't require the Visual Studio IDE.
@@ -98,6 +101,8 @@ Setting up the environment will take a while; bulding with this method is recomm
 7. Navigate to the folder you cloned vgmtrans into and select _CMakeList.txt_
 8. If everything was done correctly, Visual Studio will open the project and take some little time to build a CMake cache.
 9. Click on the green play button (if it says to select a startup item, click on the dropdown arrow next to the green play button, and then click on "vgmtrans.exe", and finally, click on the button again). The build will then start.
+
+***
 
 ## On Mac OS X <a name="osx">
 ### Requirements
