@@ -24,6 +24,7 @@ A reasonably modern Linux installation should have no troubles with the required
 * CMake
 * Qt5
 * fluidsynth 2.0
+* zlib and minizip
 ### Setting up the environment
 Use your distribution package manager to install Qt5 and fluidsynth.
 Be sure to install the _development files_ for Qt5 and not just the runtime components.
