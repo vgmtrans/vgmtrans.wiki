@@ -108,9 +108,10 @@ Setting up the environment will take a while; bulding with this method is recomm
 ### Requirements
 * Developer tools or [Xcode](https://itunes.apple.com/hr/app/xcode/id497799835)
 * [Brew](https://brew.sh/)
+* fluid synth 2.0
 ### Setting up the environment
 1. Either run 'gcc' from the command line and install the developer tools, or download Xcode from the App Store.
-2. Run `brew install git qt cmake minizip fluid-synth`
+2. Run `brew install git qt cmake minizip`
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans`
 2. Navigate into the vgmtrans folder, then run `git checkout qt-port`
