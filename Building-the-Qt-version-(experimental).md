@@ -1,5 +1,6 @@
 ## **Notice**
 The Qt port of VGMTrans is a work-in-progress and those instructions are subject to change.
+Better methods and more user-friendly instructions will be available once the port is closer to completion.
 While not being feature-complete, the port is in a stage that makes it suitable for normal usage.
 
 ### A note on 32-bit binaries
@@ -23,12 +24,16 @@ A reasonably modern Linux installation should have no troubles with the required
 * A C++14-compatible compiler
 * CMake
 * Qt5
-* fluidsynth 2.0
-* zlib and minizip
+* FluidSynth
+
+#### Optional dependencies (will use bundled versions if system doesn't have them)
+* Zlib & MiniZip (usually come in the same package)
+* TinyXML
+
 ### Setting up the environment
-Use your distribution package manager to install Qt5 and fluidsynth.
+Use your distribution package manager to install Qt5 and FluidSynth (if you don't want temporary files to be created every time you play something in the program, use FluidSynth 2.0.0 or newer).
 Be sure to install the _development files_ for Qt5 and not just the runtime components.
-You should already have a C++-14 compiler. In case you don't, please install GCC >= 5 or Clang >= 3.4.
+Any C++-14 compiler will do, but only GCC >= 5 or Clang >= 3.4 are officially supported at this time.
 
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans`
@@ -40,14 +45,14 @@ You should already have a C++-14 compiler. In case you don't, please install GCC
 ***
 
 ## On Windows, using MSYS2 <a name="msys2">
-The quickest method for building VGMTrans. By default, this will link to static libraries: it would be otherwise impossible to run the built binary outside of the MSYS2 environment (unless you ship its runtime dynamic libraries, but that is not recommended).
+Probably the quickest method to build VGMTrans on Windows. Please note that you might (will) encounter issues when running the binary outside of the MSYS2 environment. You shouldn't be using this to redistribute Windows builds.
 
 ### Requirements
 * [MSYS2](http://www.msys2.org/)
 ### Setting up the environment
 1. Download and install MSYS2 (follow the guide on the website)
 2. Open a MSYS2 shell and run this command to install the following packages:
-`pacman -S make git mingw-w64-x86_64-cmake mingw-w64-x86_64-gcc mingw-w64-x86_64-qt5-static mingw-w64-fluidsynth`
+`pacman -S make git mingw-w64-x86_64-cmake mingw-w64-x86_64-gcc mingw-w64-x86_64-qt5-static mingw-w64-x86_64-fluidsynth`
 
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans`
@@ -58,7 +63,8 @@ The quickest method for building VGMTrans. By default, this will link to static 
 
 ## On Windows, using VS2017 and vcpkg <a name="vs-noide">
 This method involves use of the command line and doesn't require the Visual Studio IDE.
-Static building is currently unavailable (missing static Qt5 dependencies)
+Static building is currently unavailable (missing static Qt5 dependencies).
+It might also fail spectacularly because vcpkg tends to break randomly.
 ### Requirements
 * [Build Tools for Visual Studio 2017](https://www.visualstudio.com/downloads/#build-tools-for-visual-studio-2017)
 * [cmake](https://cmake.org/download/)
@@ -91,10 +97,10 @@ Setting up the environment will take a while; bulding with this method is recomm
 ### Setting up the environment
 1. Download and install Visual Studio 2017
 2. Download and install Qt5
-3. Download and install fluidsynth
+3. Download and install FluidSynth
 ### Building
-1. Launch `Qt 5.x.x 64-bit for Desktop (MSVC 2017)`*
-2. From the same command line, launch `vcvars64` (usually found in `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvars64.bat`)*
+1. Launch `Qt 5.x.x 64-bit for Desktop (MSVC 2017)`
+2. From the same command line, launch `vcvars64` (usually found in `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvars64.bat`)
 3. From the same command line, launch `devenv.exe` (usually found in `"C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\devenv.exe"`)
 4. Launch a Git shell from a directory you like, and run `git clone https://github.com/vgmtrans/vgmtrans`
 5. Run `git checkout qt-port`
@@ -109,10 +115,9 @@ Setting up the environment will take a while; bulding with this method is recomm
 ### Requirements
 * Developer tools or [Xcode](https://itunes.apple.com/hr/app/xcode/id497799835)
 * [Brew](https://brew.sh/)
-* fluid synth 2.0
 ### Setting up the environment
 1. Either run 'gcc' from the command line and install the developer tools, or download Xcode from the App Store.
-2. Run `brew install git qt cmake minizip`
+2. Run `brew install git qt cmake minizip fluid-synth`
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans`
 2. Navigate into the vgmtrans folder, then run `git checkout qt-port`
@@ -120,4 +125,4 @@ Setting up the environment will take a while; bulding with this method is recomm
 4. Run `cmake ..`
 5. Run `make`
 
-You will obtain a portable vgmtrans.app
+You should obtain a portable vgmtrans.app
