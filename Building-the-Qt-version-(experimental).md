@@ -1,5 +1,6 @@
 ## **Notice**
-The Qt port in the present repository is being reworked in a separate fork. Please clone [this repository](https://github.com/sykhro/vgmtrans) for building.
+**The Qt port in the present repository is being reworked in a separate fork. Please clone [this repository](https://github.com/sykhro/vgmtrans) for building.**
+
 The Qt port of VGMTrans is a work-in-progress and those instructions are subject to change.
 Better methods and more user-friendly instructions will be available once the port is closer to completion.
 While not being feature-complete, the port is in a stage that makes it suitable for normal usage.
