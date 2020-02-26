@@ -1,9 +1,9 @@
 _The latest compiled version can always be found [here](https://github.com/sykhro/vgmtrans-qt/releases/tag/continuous-refactor) for all operating systems._
 
 ### A note on 32-bit binaries
-While there should be no problems compiling VGMTrans-Qt for 32-bit platforms, the following build instructions don't cover that in detail, as it is not a common setup. 
+While there should be no problems compiling VGMTrans for 32-bit platforms, the following build instructions don't cover that in detail, as it is not a common setup. 
 
-**You must clone the _refactor_ branch- the master branch is deprecated**
+**You must clone the _refactor_ branch - the master branch is deprecated**
 
 |Contents|
 |-|
