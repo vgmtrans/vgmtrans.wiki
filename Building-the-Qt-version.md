@@ -19,7 +19,7 @@ A reasonably modern Linux installation should have no troubles with the required
 * A C++17-compatible compiler
 * CMake
 * Qt 5.9 or newer
-* FluidSynth (any version, recommended >= 2.0.0)
+* FluidSynth (any version, required >= 1.0.0, recommended >= 2.1.0)
 
 ### Setting up the environment
 Use your distribution package manager to install Qt5 and FluidSynth (if you don't want temporary files to be created every time you play something in the program, use FluidSynth 2.0.0 or newer).
@@ -55,9 +55,9 @@ The following steps will help you package the application (it would otherwise fa
 
 6. Run `mkdir deploy`
 7. Run `copy src\vgmtrans-qt\vgmtrans.exe deploy`
-7. Run `copy externals\win-deps\fluidsynth2-msvc2017-x64\*.dll deploy`
+7. Run `copy externals\win-deps\fluidsynth2-msvc2019-x64\*.dll deploy`
 8. Run `mkdir deploy\qtdata`
-8. Run `xcopy C:\vgmtrans\externals\win-deps\qt5-msvc2017-x64\plugins qtdata\ /s /e /h`
+8. Run `xcopy C:\vgmtrans\externals\win-deps\qt5-msvc2019-x64\plugins qtdata\ /s /e /h`
 9. Run `(echo [Paths] && echo.Plugins = ./qtdata) > deploy\qt.conf`
 
 The `deploy` folder now contains everything VGMTrans needs to run.
@@ -66,3 +66,15 @@ The `deploy` folder now contains everything VGMTrans needs to run.
 
 ## On Mac OS X <a name="osx">
 Not yet covered, but the general idea is to use brew to install the dependencies (including the compiler) and then follow the same steps as on Linux.
+
+### Requirements
+* brew
+
+### Setting up the environment
+1. Use brew to install a C++17 compiler, Qt, FluidSynth, CMake, ninja.
+
+### Building
+1. Run `git clone https://github.com/vgmtrans/vgmtrans -b refactor`
+2. Run `mkdir build && cd build`
+3. Run `cmake -GNinja ..`
+4. Run `ninja`
