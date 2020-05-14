@@ -23,7 +23,7 @@ A reasonably modern Linux installation should have no troubles with the required
 
 ### Setting up the environment
 Use your distribution package manager to install Qt5 and FluidSynth.
-Please note that not all distribution package FluidSynth 2 so you might have to compile it yourself.
+Please note that not all distributions package FluidSynth 2 yet so you might have to compile it yourself.
 Be sure to install the _development files_ for Qt5 and not just the runtime components.
 Any C++-17 compiler will do, but only GCC >= 7 or Clang >= 5 are officially supported at this time.
 
