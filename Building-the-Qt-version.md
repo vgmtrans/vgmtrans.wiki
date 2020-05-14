@@ -1,4 +1,4 @@
-_The latest compiled version can always be found [here](https://github.com/sykhro/vgmtrans-qt/releases/tag/continuous-refactor) for all operating systems._
+_The latest compiled version can always be found [here](https://github.com/vgmtrans/vgmtrans/actions) for all operating systems._
 
 ### A note on 32-bit binaries
 While there should be no problems compiling VGMTrans for 32-bit platforms, the following build instructions don't cover that in detail, as it is not a common setup. 
@@ -16,13 +16,14 @@ While there should be no problems compiling VGMTrans for 32-bit platforms, the f
 ## On Linux <a name="linux">
 A reasonably modern Linux installation should have no troubles with the required dependencies.
 ### Requirements
-* A C++17-compatible compiler
-* CMake
-* Qt 5.9 or newer
-* FluidSynth (any version, required >= 1.0.0, recommended >= 2.1.0)
+* A C++17-compatible compiler (latest `clang` is recommended)
+* CMake >= 3.12
+* Qt >= 5.9 (recommended >= 5.14)
+* FluidSynth >= 2.0.0 (recommended >= 2.1.0)
 
 ### Setting up the environment
-Use your distribution package manager to install Qt5 and FluidSynth (if you don't want temporary files to be created every time you play something in the program, use FluidSynth 2.0.0 or newer).
+Use your distribution package manager to install Qt5 and FluidSynth.
+Please note that not all distribution package FluidSynth 2 so you might have to compile it yourself.
 Be sure to install the _development files_ for Qt5 and not just the runtime components.
 Any C++-17 compiler will do, but only GCC >= 7 or Clang >= 5 are officially supported at this time.
 
