@@ -18,7 +18,7 @@ A reasonably modern Linux installation should have no troubles with the required
 ### Requirements
 * A C++17-compatible compiler (latest `clang` is recommended)
 * CMake >= 3.12
-* Qt >= 5.9 (recommended >= 5.14)
+* Qt (QtWidgets, QtSvg) >= 5.9 (recommended >= 5.14)
 * FluidSynth >= 2.0.0 (recommended >= 2.1.0)
 
 ### Setting up the environment
@@ -56,17 +56,21 @@ The following steps will help you package the application (it would otherwise fa
 
 6. Run `mkdir deploy`
 7. Run `copy src\vgmtrans-qt\vgmtrans.exe deploy`
-7. Run `copy externals\win-deps\fluidsynth2-msvc2019-x64\*.dll deploy`
-8. Run `mkdir deploy\qtdata`
-8. Run `xcopy C:\vgmtrans\externals\win-deps\qt5-msvc2019-x64\plugins qtdata\ /s /e /h`
-9. Run `(echo [Paths] && echo.Plugins = ./qtdata) > deploy\qt.conf`
+8. Run `copy externals\win-deps\fluidsynth2-msvc2019-x64\*.dll deploy`
+9. Run `copy ..\externals\win-deps\qt5-msvc2019-x64\bin\Qt5Core.dll deploy`
+10. Run `copy ..\externals\win-deps\qt5-msvc2019-x64\bin\Qt5Gui.dll deploy`
+11. Run `copy ..\externals\win-deps\qt5-msvc2019-x64\bin\Qt5Widgets.dll deploy`
+12. Run `copy ..\externals\win-deps\qt5-msvc2019-x64\bin\Qt5Svg.dll deploy`
+13. Run `mkdir deploy\qtdata`
+14. Run `xcopy C:\vgmtrans\externals\win-deps\qt5-msvc2019-x64\plugins qtdata\ /s /e /h`
+15. Run `(echo [Paths] && echo.Plugins = ./qtdata) > deploy\qt.conf`
 
 The `deploy` folder now contains everything VGMTrans needs to run.
 
 ***
 
 ## On Mac OS X <a name="osx">
-Not yet covered, but the general idea is to use brew to install the dependencies (including the compiler) and then follow the same steps as on Linux.
+Roughly the same steps as on Linux.
 
 ### Requirements
 * brew
