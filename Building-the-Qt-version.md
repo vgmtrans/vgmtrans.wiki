@@ -76,10 +76,12 @@ Roughly the same steps as on Linux.
 * brew
 
 ### Setting up the environment
-1. Use brew to install a C++17 compiler, Qt, FluidSynth, CMake, ninja.
+1. Use brew to install a C++17 compiler (very important!)
+2. Use brew Qt, FluidSynth, CMake, ninja.
 
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans -b refactor`
 2. Run `mkdir build && cd build`
-3. Run `cmake -GNinja ..`
+3. Run `cmake -DCMAKE_C_COMPILER="gcc-10" -DCMAKE_CXX_COMPILER="g++-10" -GNinja ..`
+This is in case you have installed GCC10 from brew. Replace gcc-10 and g++-10 with the executable names of the compiler you just installed.
 4. Run `ninja`
