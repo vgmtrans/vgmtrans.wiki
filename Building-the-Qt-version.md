@@ -1,9 +1,5 @@
-_The latest compiled version can always be found [here](https://github.com/vgmtrans/vgmtrans/actions) for all operating systems._
-
-### A note on 32-bit binaries
-While there should be no problems compiling VGMTrans for 32-bit platforms, the following build instructions don't cover that in detail, as it is not a common setup. 
-
-**You must clone the _refactor_ branch - the master branch is deprecated**
+Work for the Qt port is ongoing in the `master` branch. However, it is (at the time of writing) not suited for regular usage.
+A usable version is implemented in the `refactor` but might fall behind on some features. The following instructions assume compilation of the `refactor` branch.
 
 |Contents|
 |-|
