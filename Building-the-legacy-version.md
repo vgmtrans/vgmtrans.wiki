@@ -1,11 +1,12 @@
-### Requirements
-- [Visual Studio Community](http://www.visualstudio.com/products/visual-studio-community-vs) 2015
-  - Later versions also might work.
-  - Visual Studio 2013 will also work, but you need to use the right version of Windows SDK and recompile TinyXML library.
-- [Windows SDK v8.x](https://msdn.microsoft.com/windows/desktop/bg162891.aspx) or later
-  - Visual Studio 2013 includes Windows SDK v8.1a.
+The legacy version is only native to Windows.
 
-Please read "Visual Studio Express and ATL headers" section below, if you are going to use Visual Studio Express.
+**IMPORTANT NOTICE**
+
+The following instructions are possibly incomplete, intended for developers or power users. If you just want to use VGMTrans, you don't need to do this; get the latest version [here](https://ci.appveyor.com/project/sykhro/vgmtrans-ci/branch/master/artifacts).
+
+### Requirements
+- Build Tools for Visual Studio 2019
+  - toolkit version currently in use is v142
 
 ### Other Dependencies
 
