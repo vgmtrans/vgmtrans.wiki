@@ -32,10 +32,8 @@ You can install the application using the `install` target (permissions needed);
 
 ***
 
-## On Windows, using VS2019 build tools
+## On Windows, using VS2019 build tools <a name="vs-noide">
 This method involves use of the command line and doesn't require the Visual Studio IDE.
-
-If you want to set up the development environment for VGMTrans, you might want to install Qt5 on your own instead of relying on our bundled version.
 
 ### Requirements
 * [Build Tools for Visual Studio 2019](https://www.visualstudio.com/downloads/#build-tools-for-visual-studio-2019)
