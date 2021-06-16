@@ -1,5 +1,4 @@
-Work for the Qt port is ongoing in the `master` branch. However, it is (at the time of writing) not suited for regular usage.
-A usable version is implemented in the `refactor` but might fall behind on some features. The following instructions assume compilation of the `refactor` branch.
+_You might not need to do this! Every commit gets built automatically and binaries for them remain available for download. Check the README for links._
 
 |Contents|
 |-|
@@ -16,6 +15,7 @@ A reasonably modern Linux installation should have no troubles with the required
 * CMake >= 3.12
 * Qt (QtWidgets, QtSvg) >= 5.9 (recommended >= 5.14)
 * FluidSynth >= 2.0.0 (recommended >= 2.1.0)
+* Ninja (optional)
 
 ### Setting up the environment
 Use your distribution package manager to install Qt5 and FluidSynth.
@@ -24,10 +24,11 @@ Be sure to install the _development files_ for Qt5 and not just the runtime comp
 Any C++-17 compiler will do, but only GCC >= 7 or Clang >= 5 are officially supported at this time.
 
 ### Building
-1. Run `git clone https://github.com/vgmtrans/vgmtrans -b refactor`
-2. Run `mkdir build && cd build`
-3. Run `cmake ..`
-4. Run `make -j$(nproc)`
+1. Run `git clone https://github.com/vgmtrans/vgmtrans` and enter the cloned folder
+2. Run `cmake -B build`, optionally add `-G Ninja` if you have Ninja installed
+3. Run `cmake --build build --target vgmtrans --parallel`
+
+You can install the application using the `install` target (permissions needed); be sure to adjust `CMAKE_INSTALL_PREFIX` to match your distribution (although installing applications bypassing the package manager is usually a horrible idea).
 
 ***
 
@@ -38,30 +39,12 @@ If you want to set up the development environment for VGMTrans, you might want t
 
 ### Requirements
 * [Build Tools for Visual Studio 2019](https://www.visualstudio.com/downloads/#build-tools-for-visual-studio-2019)
-
-### Setting up the environment
-1. Download and install the Build Tools for Visual Studio 2019
+* [Git for Windows](https://git-scm.com/download/win) might be already included in the Build Tools for Visual Studio
 
 ### Building
-1. Launch the Visual Studio developer command-line (e.g. *x64 Native Tools Command Prompt for VS 2019*) from any directory you like, and run `git clone -b refactor --recursive https://github.com/vgmtrans/vgmtrans`
-3. Run `mkdir build && cd build`
-4. Run `cmake -GNinja .. `
-5. Run `ninja` (you can specify the number of threads with -j)
-
-The following steps will help you package the application (it would otherwise fail to start)
-
-6. Run `mkdir deploy`
-7. Run `copy src\vgmtrans-qt\vgmtrans.exe deploy`
-8. Run `copy externals\win-deps\fluidsynth2-msvc2019-x64\*.dll deploy`
-9. Run `copy ..\externals\win-deps\qt5-msvc2019-x64\bin\Qt5Core.dll deploy`
-10. Run `copy ..\externals\win-deps\qt5-msvc2019-x64\bin\Qt5Gui.dll deploy`
-11. Run `copy ..\externals\win-deps\qt5-msvc2019-x64\bin\Qt5Widgets.dll deploy`
-12. Run `copy ..\externals\win-deps\qt5-msvc2019-x64\bin\Qt5Svg.dll deploy`
-13. Run `mkdir deploy\qtdata`
-14. Run `xcopy C:\vgmtrans\externals\win-deps\qt5-msvc2019-x64\plugins qtdata\ /s /e /h`
-15. Run `(echo [Paths] && echo.Plugins = ./qtdata) > deploy\qt.conf`
-
-The `deploy` folder now contains everything VGMTrans needs to run.
+1. Launch the Visual Studio developer command-line (e.g. *x64 Native Tools Command Prompt for VS 2019*) from any directory you like, and run `git clone --recursive https://github.com/vgmtrans/vgmtrans`, then enter the `vgmtrans` folder
+2. Run `cmake -B build`
+3. Run `cmake --build build --target vgmtrans --parallel`
 
 ***
 
@@ -73,11 +56,11 @@ Roughly the same steps as on Linux.
 
 ### Setting up the environment
 1. Use brew to install a C++17 compiler (very important!)
-2. Use brew Qt, FluidSynth, CMake, ninja.
+2. Use brew to install Qt5, FluidSynth, CMake, ninja.
 
 ### Building
-1. Run `git clone https://github.com/vgmtrans/vgmtrans -b refactor`
-2. Run `mkdir build && cd build`
-3. Run `cmake -DCMAKE_C_COMPILER="gcc-10" -DCMAKE_CXX_COMPILER="g++-10" -GNinja ..`
+1. Run `git clone https://github.com/vgmtrans/vgmtrans` and enter the `vgmtrans` folder
+2. Run `cmake -DCMAKE_C_COMPILER="gcc-10" -DCMAKE_CXX_COMPILER="g++-10" -B build`
 This is in case you have installed GCC10 from brew. Replace gcc-10 and g++-10 with the executable names of the compiler you just installed.
-4. Run `ninja`
+3. Run `cmake --build build --target vgmtrans --parallel`
+
