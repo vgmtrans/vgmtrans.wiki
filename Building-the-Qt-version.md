@@ -44,7 +44,7 @@ If you want to set up the development environment for VGMTrans, you might want t
 ### Building
 1. Launch the Visual Studio developer command-line (e.g. *x64 Native Tools Command Prompt for VS 2019*) from any directory you like, and run `git clone --recursive https://github.com/vgmtrans/vgmtrans`, then enter the `vgmtrans` folder
 2. Run `cmake -B build`
-3. Run `cmake --build build --target vgmtrans --parallel`
+3. Run `cmake --build build --target vgmtrans --config "Release" --parallel`
 
 ***
 
