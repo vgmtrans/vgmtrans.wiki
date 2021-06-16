@@ -14,7 +14,7 @@ A reasonably modern Linux installation should have no troubles with the required
 * A C++17-compatible compiler (latest `clang` is recommended)
 * CMake >= 3.12
 * Qt (QtWidgets, QtSvg) >= 5.9 (recommended >= 5.14)
-* FluidSynth >= 2.0.0 (recommended >= 2.1.0)
+* Development libraries for FluidSynth >= 2.0.0 (recommended >= 2.1.0) (usually packaged by distros as libfluidsynth-dev)
 * Ninja (optional)
 
 ### Setting up the environment
