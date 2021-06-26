@@ -15,6 +15,7 @@ A reasonably modern Linux installation should have no troubles with the required
 * CMake >= 3.12
 * Qt (QtWidgets, QtSvg) >= 5.9 (recommended >= 5.14)
 * Development libraries for FluidSynth >= 2.0.0 (recommended >= 2.1.0) (might be packaged by distros as libfluidsynth-dev)
+* Optional: minizip
 
 ### Setting up the environment
 Use your distribution package manager to install the __development packages__ for Qt5 and FluidSynth.
