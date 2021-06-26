@@ -15,17 +15,14 @@ A reasonably modern Linux installation should have no troubles with the required
 * CMake >= 3.12
 * Qt (QtWidgets, QtSvg) >= 5.9 (recommended >= 5.14)
 * Development libraries for FluidSynth >= 2.0.0 (recommended >= 2.1.0) (might be packaged by distros as libfluidsynth-dev)
-* Ninja (optional)
 
 ### Setting up the environment
-Use your distribution package manager to install Qt5 and FluidSynth.
+Use your distribution package manager to install the __development packages__ for Qt5 and FluidSynth.
 Please note that not all distributions package FluidSynth 2 yet so you might have to compile it yourself.
-Be sure to install the _development files_ for Qt5 and not just the runtime components.
-Any C++-17 compiler will do, but only GCC >= 7 or Clang >= 5 are officially supported at this time.
 
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans` and enter the cloned folder
-2. Run `cmake -B build`, optionally add `-G Ninja` if you have Ninja installed
+2. Run `cmake -B build`
 3. Run `cmake --build build --target vgmtrans --parallel`
 
 You can install the application using the `install` target (permissions needed); be sure to adjust `CMAKE_INSTALL_PREFIX` to match your distribution (although installing applications bypassing the package manager is usually a horrible idea).
