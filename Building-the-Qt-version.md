@@ -1,4 +1,6 @@
-_You might not need to do this! Every commit gets built automatically and binaries for them remain available for download. Check the README for links._
+**IMPORTANT NOTICE**
+
+The following instructions are possibly incomplete, intended for developers or power users. If you just want to use VGMTrans, you don't need to do this; links for the latest version are in the README.
 
 |Contents|
 |-|
