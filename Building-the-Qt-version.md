@@ -54,7 +54,7 @@ Roughly the same steps as on Linux.
 
 ### Setting up the environment
 1. Make sure you have the latest XCode tools (run `xcode-select --install`)
-2. Use brew to install Qt5, FluidSynth, CMake.
+2. Use brew to install Qt5 (or Qt6), FluidSynth, CMake.
 
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans` and enter the `vgmtrans` folder
