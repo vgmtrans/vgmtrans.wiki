@@ -12,6 +12,8 @@ The following instructions are possibly incomplete, intended for developers or p
 
 ## On Linux <a name="linux">
 A reasonably modern Linux installation should have no troubles with the required dependencies.
+
+_Note: the application uses ALSA, not PulseAudio! You will need `pulseaudio-alsa` or `pipewire-alsa` to use it._
 ### Requirements
 * A C++17-compatible compiler (latest `clang` is recommended)
 * CMake >= 3.12
