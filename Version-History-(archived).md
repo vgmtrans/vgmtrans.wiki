@@ -1,3 +1,4 @@
+**The following information is provided for historical purposes, this article is not actively maintained**
 This article shows the revision history of VGMTrans.
 
 If you want to see more detailed changes, you can refer to the commit history of Git repository.
