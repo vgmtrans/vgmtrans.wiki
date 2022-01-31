@@ -16,12 +16,10 @@ A reasonably modern Linux installation should have no troubles with the required
 * A C++17-compatible compiler (latest `clang` is recommended)
 * CMake >= 3.12
 * Qt (QtWidgets, QtSvg) >= 5.9 (recommended >= 5.14)
-* Development libraries for FluidSynth >= 2.0.0 (recommended >= 2.1.0) (might be packaged by distros as libfluidsynth-dev)
 * Optional: minizip
 
 ### Setting up the environment
-Use your distribution package manager to install the __development packages__ for Qt5 and FluidSynth.
-Please note that not all distributions package FluidSynth 2 yet so you might have to compile it yourself.
+Use your distribution package manager to install the __development packages__ for Qt5 or Qt6.
 
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans` and enter the cloned folder
@@ -54,7 +52,7 @@ Roughly the same steps as on Linux.
 
 ### Setting up the environment
 1. Make sure you have the latest XCode tools (run `xcode-select --install`)
-2. Use brew to install Qt5 (or Qt6), FluidSynth, CMake.
+2. Use brew to install Qt5 (or Qt6), CMake.
 
 ### Building
 1. Run `git clone https://github.com/vgmtrans/vgmtrans` and enter the `vgmtrans` folder
