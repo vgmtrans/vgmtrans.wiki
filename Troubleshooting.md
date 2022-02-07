@@ -1,8 +1,10 @@
-# Wrong song is sometimes detected in SPC file (SNES)
+# Super Famicom / Super NES
+
+## Wrong song is sometimes detected in SPC file
 
 **Workaround**: Open the SPC file in [SNES SPC700 Player](https://github.com/dgrfactory/spcplay), play it for a while, and then save it to another SPC file using "Save As...". If VGMTrans still does not detect the correct song in that new SPC file, please report to us.
 
-## Why is this happening?
+### Why is this happening?
 
 This is based on two main reasons:
 
