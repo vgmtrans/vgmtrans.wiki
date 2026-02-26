@@ -1,6 +1,5 @@
-**IMPORTANT NOTICE**
-
-The following instructions are possibly incomplete, intended for developers or power users. If you just want to use VGMTrans, you don't need to do this; links for the latest version are in the README.
+> [!warning]
+> This guide is outdated and preserved as reference for old builds. Please consult BUILDING.md
 
 |Contents|
 |-|
